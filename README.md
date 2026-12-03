@@ -1,16 +1,87 @@
-# React + Vite
+# TaskFlow — Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive task management application built with React and Tailwind CSS. TaskFlow helps users organize daily tasks, track progress, and manage their workflow through a clean dashboard.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View TaskFlow](https://task-manager-4v7l.vercel.app)
 
-## React Compiler
+## Screenshots
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Dashboard
+![TaskFlow Dashboard](./screenshots/dashboard.png)
 
-## Expanding the ESLint configuration
+### Task Management
+![Task Management](./screenshots/tasks.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Mobile View
+![Mobile View](./screenshots/mobile-view-2.png)
+
+## Features
+
+- **Add Tasks:** Create new tasks with a simple input form.
+- **Edit Tasks:** Update existing task titles.
+- **Complete Tasks:** Mark tasks as completed or undo completion.
+- **Delete Tasks:** Remove tasks from the list.
+- **Dashboard Statistics:** View total, pending, and completed task counts.
+- **Persistent Storage:** Tasks remain available after refreshing the browser using localStorage.
+- **Responsive Design:** Layout adapts to different screen sizes.
+
+## Tech Stack
+
+- React 19
+- JavaScript (ES6+)
+- Vite
+- Tailwind CSS v4
+- Browser localStorage
+- Git and GitHub
+- Vercel
+
+## Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/mayukhbuilds/task-manager.git
+```
+
+Navigate into the project directory:
+
+```bash
+cd task-manager
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+## What I Learned
+
+- Building reusable React components.
+- Managing application state using `useState`.
+- Using `useEffect` to synchronize React state with localStorage.
+- Working with JavaScript array methods such as `map`, `filter`, and `find`.
+- Updating arrays and objects immutably.
+- Implementing CRUD functionality.
+- Styling responsive interfaces with Tailwind CSS.
+- Deploying a React application using Vercel.
+
+## Author
+
+**Mayukh Rajbanshi**
+
+- GitHub: [@mayukhbuilds](https://github.com/mayukhbuilds)
