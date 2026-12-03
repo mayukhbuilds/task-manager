@@ -9,7 +9,7 @@ A responsive task management application built with React and Tailwind CSS. Task
 ## Screenshots
 
 ### Dashboard
-![TaskFlow Dashboard](./screenshots/dashboard.png)
+![TaskFlow Dashboard](./screenshots/Dashboard.png)
 
 ### Task Management
 ![Task Management](./screenshots/tasks.png)
