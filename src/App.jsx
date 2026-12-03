@@ -2,9 +2,15 @@ import Header from "./components/Header";
 import Dashboard from "./components/Dashboard";
 import Counter from "./components/Counter";
 import TaskForm from "./components/TaskForm";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 function App(){
-    const [tasks, setTasks]= useState([]);
+    const [tasks, setTasks]= useState( () => {
+        const savedTasks= localStorage.getItem("tasks");
+        return savedTasks? JSON.parse(savedTasks): [];
+    });
+    useEffect( ()=> {
+        localStorage.setItem("tasks", JSON.stringify(tasks));
+    }, [tasks]);
     const totalTasks= tasks.length;
     const pendingTasks= tasks.filter(task => !task.completed).length; 
     const completedTasks= tasks.filter(task => task.completed).length; 
